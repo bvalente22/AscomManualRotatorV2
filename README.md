@@ -37,7 +37,9 @@ When you rotate your imaging camera manually (e.g., to frame a target), PHD2 nee
 
 1. Open PHD2 and go to the connection dialog.
 2. Under **Rotator**, click the dropdown and choose **PHD Manual ASCOM Rotator V2**.
-3. Click **Connect**. The manual rotator control window will appear.
+3. Click **Connect**. The manual rotator control window will appear:
+
+![Control Window](docs/images/control-form-light.png)
 
 ### Setting the Camera Angle
 
@@ -47,7 +49,11 @@ When you rotate your imaging camera manually (e.g., to frame a target), PHD2 nee
 
 ### Setup Dialog
 
-Access the setup dialog through the ASCOM Chooser (click the wrench/properties icon next to the driver name) **before** connecting. Options include:
+Access the setup dialog through the ASCOM Chooser (click the wrench/properties icon next to the driver name) **before** connecting.
+
+![Setup Dialog](docs/images/setup-dialog.png)
+
+Options include:
 
 | Setting | Description |
 |---|---|
@@ -61,6 +67,8 @@ Access the setup dialog through the ASCOM Chooser (click the wrench/properties i
 ### Night Mode
 
 Check the **Night Mode** box on the control window to switch to a red-on-black color scheme that preserves your dark adaptation while observing.
+
+![Night Mode](docs/images/control-form-night.png)
 
 ## Building from Source
 
